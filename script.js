@@ -229,6 +229,14 @@ const translations={
   "project4-task3":"<strong>Chat en temps réel</strong> via HTTP Polling",
   "project4-task4":"Base de données avec <strong>Prisma ORM & SQLite</strong>",
   "project4-task5":"Multilinguisme & <strong>mode sombre/clair</strong>",
+  "project6-badge":"Projet en équipe · Fullstack",
+  "project6-title":"Codecracker – Mastermind Multijoueur",
+  "project6-desc":"Mastermind multijoueur en temps réel avec gameplay via WebSockets. Projet d'informatique en binôme, noté 1,4.",
+  "project6-task1":"<strong>Lobby & parties</strong> en temps réel via WebSockets",
+  "project6-task2":"<strong>Authentification JWT</strong> & autorisation basée sur les rôles",
+  "project6-task3":"<strong>Gestion des utilisateurs</strong> admin avec CRUD complet",
+  "project6-task4":"<strong>Niveaux de difficulté</strong> configurables & chat de lobby",
+  "project6-task5":"Conteneurisé avec <strong>Podman / Docker Compose</strong>",
   "contact-success":"Message envoyé – merci !"
 },
 "English":{
@@ -349,6 +357,14 @@ const translations={
   "project4-task3":"<strong>Real-time chat</strong> via HTTP Polling",
   "project4-task4":"Database integration with <strong>Prisma ORM & SQLite</strong>",
   "project4-task5":"Multilingual support & <strong>dark/light mode</strong>",
+  "project6-badge":"Team Project · Fullstack",
+  "project6-title":"Codecracker – Multiplayer Mastermind",
+  "project6-desc":"Real-time multiplayer Mastermind with WebSocket-based gameplay. University team project, graded 1.4.",
+  "project6-task1":"Real-time <strong>lobby & game rounds</strong> via WebSockets",
+  "project6-task2":"<strong>JWT authentication</strong> & role-based authorization",
+  "project6-task3":"Admin <strong>user management</strong> with full CRUD",
+  "project6-task4":"Configurable <strong>difficulty levels</strong> & lobby chat",
+  "project6-task5":"Containerized with <strong>Podman / Docker Compose</strong>",
   "contact-success":"Message sent – thank you!"
 },
 "Deutsch":{
@@ -469,6 +485,14 @@ const translations={
   "project4-task3":"<strong>Echtzeit-Chat</strong> via HTTP-Polling",
   "project4-task4":"Datenbankanbindung mit <strong>Prisma ORM & SQLite</strong>",
   "project4-task5":"Mehrsprachigkeit & <strong>Dark/Light-Mode</strong>",
+  "project6-badge":"Teamprojekt · Fullstack",
+  "project6-title":"Codecracker – Multiplayer-Mastermind",
+  "project6-desc":"Rundenbasiertes Multiplayer-Mastermind mit Echtzeit-Gameplay über WebSockets. Informatikprojekt im Zweierteam, bewertet mit der Note 1,4.",
+  "project6-task1":"Echtzeit-<strong>Lobby & Spielrunden</strong> über WebSockets",
+  "project6-task2":"<strong>JWT-Authentifizierung</strong> & rollenbasierte Autorisierung",
+  "project6-task3":"Admin-<strong>Benutzerverwaltung</strong> mit vollständigem CRUD",
+  "project6-task4":"Konfigurierbare <strong>Schwierigkeitsstufen</strong> & Lobby-Chat",
+  "project6-task5":"Containerisiert mit <strong>Podman / Docker Compose</strong>",
   "contact-success":"Nachricht gesendet – vielen Dank!"
 }
 };
